@@ -872,7 +872,7 @@ let selectedCompareIndices = [];
 let selectedCompareCategory = null;
 
 const $ = id => document.getElementById(id);
-const esc = value => String(value ? "").replace(/[&<>"']/g, c =>
+const esc = value => String(value ?? "").replace(/[&<>"']/g, c =>
   ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pct = value => value == null ? "—" : Number(value).toFixed(1) + "%";
 const scoreClass = value => value == null ? "muted" : value >= 80 ? "good" : value >= 50 ? "mid" : "low";
@@ -1183,8 +1183,7 @@ function reportMetric(report, key) {
 }
 
 function completionRate(report) {
-  const value = report.response_completion_rate_percent ?
-    report.completion_rate_percent;
+  const value = report.response_completion_rate_percent ?? report.completion_rate_percent;
   if (value == null) return null;
   const number = Number(value);
   return Number.isFinite(number) ? number : null;
@@ -3003,7 +3002,7 @@ function markdownInline(value) {
 }
 
 function renderMarkdown(value) {
-  const lines = String(value ? "").replace(/\r\n?/g, "\n").split("\n");
+  const lines = String(value ?? "").replace(/\r\n?/g, "\n").split("\n");
   const output = [];
   let i = 0;
 
@@ -3094,7 +3093,7 @@ function renderMarkdown(value) {
 }
 
 function detectCodeLanguage(value) {
-  const text = String(value ? "").trim();
+  const text = String(value ?? "").trim();
   if (!text) return "";
 
   // Valid JSON, including compact one-line objects and arrays.
@@ -3252,7 +3251,7 @@ function renderAttemptDetails(item) {
     ["Score", evaluation.score == null ? "?" : `${Number(evaluation.score).toFixed(1)} / ${item.max_score * 100}`],
     ["Status", evaluation.status || item.status || "?"],
     ["Latency", item.latency_seconds == null ? "?" : `${Number(item.latency_seconds).toFixed(2)}s`],
-    ["Tokens", item.total_tokens ? "?"],
+    ["Tokens", item.total_tokens == null ? "?" : Number(item.total_tokens).toLocaleString()],
     ["Tokens/sec", item.generation_tokens_per_second == null ? "?" : Number(item.generation_tokens_per_second).toFixed(2)]
   ];
 
@@ -3387,8 +3386,8 @@ function renderTaskAttempts() {
     ["Average score", report.average_score == null ? "?" : Number(report.average_score).toFixed(1)],
     ["Response completion", completionRate(report) == null ? "?" : `${completionRate(report).toFixed(1)}%`],
     ["Scoring coverage", report.scoring_coverage_percent == null ? "?" : `${Number(report.scoring_coverage_percent).toFixed(1)}%`],
-    ["Task attempts", String(report.attempt_count ? attempts.length)],
-    ["Scored", String(report.automatically_scored ? 0)],
+    ["Task attempts", String(report.attempt_count ?? attempts.length)],
+    ["Scored", String(report.automatically_scored ?? 0)],
     ["Benchmark duration", formatDuration(report.duration_seconds)]
   ];
 
@@ -3667,8 +3666,7 @@ function renderCompareSummary() {
         ["Server build", report => runtimeText(report.runtime_metadata?.props?.server_build)],
         ["Server default context", report => runtimeText(report.runtime_metadata?.props?.default_context_size)],
         ["Server slot capacity", report => runtimeText(
-          report.runtime_metadata?.props?.total_slots ?
-          report.runtime_metadata?.slots?.reported_count
+          report.runtime_metadata?.props?.total_slots ?? report.runtime_metadata?.slots?.reported_count
         )],
         ["Slot context sizes", report => runtimeText(report.runtime_metadata?.slots?.context_sizes)],
         ["Slots flagged speculative", report => runtimeText(report.runtime_metadata?.slots?.speculative_slots)],
@@ -3790,7 +3788,7 @@ function renderCompareSummary() {
     </tr>
     ${categoryNames.map(category => {
       const categoryValues = selectedReports.map(report =>
-        categoryAverages(report)[category] ? null
+        categoryAverages(report)[category] ?? null
       );
       return `
       <tr

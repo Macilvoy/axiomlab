@@ -1,4 +1,4 @@
-﻿# AxiomLab
+# AxiomLab
 
 An extensible AI evaluation and benchmarking platform for LLMs, coding agents, reasoning, tool use, memory, and autonomous workflows.
 
@@ -134,12 +134,12 @@ Task IDs and legacy category mappings are preserved for compatibility.
 
 ## Project structure
 
-- `config/` вЂ” benchmark configuration.
-- `dashboard/` вЂ” dashboard interface and server.
-- `runner/` вЂ” execution, integrations, validation, and scoring.
-- `tasks/` вЂ” benchmark task definitions.
-- `tests/` вЂ” automated tests.
-- `manual_benchmark/` вЂ” manual evaluation tools and templates.
+- `config/`  -  benchmark configuration.
+- `dashboard/`  -  dashboard interface and server.
+- `runner/`  -  execution, integrations, validation, and scoring.
+- `tasks/`  -  benchmark task definitions.
+- `tests/`  -  automated tests.
+- `manual_benchmark/`  -  manual evaluation tools and templates.
 
 ## Architecture
 
