@@ -1,0 +1,63 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Local environment and secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Local Codex data
+codex-home/
+workspace/
+models_cache.json
+
+# Generated dashboard
+dashboard/index.html
+
+# Benchmark outputs and historical local data
+results/
+results_rescored_*/
+legacy_normalized_*/
+
+# Temporary and diagnostic files
+*.tmp
+*.log
+*.bak
+*.bak_*
+*.trendscope_backup
+diagnostic_matches.txt
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Private manual benchmark results
+manual_benchmark/imported_runs/
+manual_benchmark/responses/*_responses.json
+
+# Historical task-file backups
+tasks/*.before_*
+tasks/*.pre_*
+
+# Local machine-specific configuration
+config/benchmark.local.json
+
+# Local patch and maintenance scripts
+*.pre_*_backup
+runner/patch_mem007.py
+runner/test_mem007.py
+
+# Superseded historical prompt exports
+manual_benchmark/prompts/trendscope_75_tasks.*
+manual_benchmark/prompts/WEB_CHAT_FULL_BENCHMARK.txt
+manual_benchmark/prompts/WEB_CHAT_INSTRUCTIONS.txt
+
+# All pre-change backup files
+*.pre_*

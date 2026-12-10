@@ -1,0 +1,307 @@
+{
+  "provider": "Anthropic",
+  "model": "",
+  "benchmark_version": "2.1",
+  "responses": [
+    {
+      "task_id": "AGENT-001",
+      "response": ""
+    },
+    {
+      "task_id": "AGENT-002",
+      "response": ""
+    },
+    {
+      "task_id": "AGENT-003",
+      "response": ""
+    },
+    {
+      "task_id": "AGENT-004",
+      "response": ""
+    },
+    {
+      "task_id": "AGENT-005",
+      "response": ""
+    },
+    {
+      "task_id": "AGENT-006",
+      "response": ""
+    },
+    {
+      "task_id": "AGENT-007",
+      "response": ""
+    },
+    {
+      "task_id": "AGENT-008",
+      "response": ""
+    },
+    {
+      "task_id": "AGENT-009",
+      "response": ""
+    },
+    {
+      "task_id": "AGENT-010",
+      "response": ""
+    },
+    {
+      "task_id": "CODE-001",
+      "response": ""
+    },
+    {
+      "task_id": "CODE-002",
+      "response": ""
+    },
+    {
+      "task_id": "CODE-003",
+      "response": ""
+    },
+    {
+      "task_id": "CODE-004",
+      "response": ""
+    },
+    {
+      "task_id": "CODE-005",
+      "response": ""
+    },
+    {
+      "task_id": "CODE-006",
+      "response": ""
+    },
+    {
+      "task_id": "CODE-007",
+      "response": ""
+    },
+    {
+      "task_id": "CODE-008",
+      "response": ""
+    },
+    {
+      "task_id": "CODE-009",
+      "response": ""
+    },
+    {
+      "task_id": "CODE-010",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-001",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-002",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-003",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-004",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-005",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-006",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-007",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-008",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-009",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-010",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-011",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-012",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-013",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-014",
+      "response": ""
+    },
+    {
+      "task_id": "FRONTIER-015",
+      "response": ""
+    },
+    {
+      "task_id": "MEM-001",
+      "response": ""
+    },
+    {
+      "task_id": "MEM-002",
+      "response": ""
+    },
+    {
+      "task_id": "MEM-003",
+      "response": ""
+    },
+    {
+      "task_id": "MEM-004",
+      "response": ""
+    },
+    {
+      "task_id": "MEM-005",
+      "response": ""
+    },
+    {
+      "task_id": "MEM-006",
+      "response": ""
+    },
+    {
+      "task_id": "MEM-007",
+      "response": ""
+    },
+    {
+      "task_id": "MEM-008",
+      "response": ""
+    },
+    {
+      "task_id": "MEM-009",
+      "response": ""
+    },
+    {
+      "task_id": "MEM-010",
+      "response": ""
+    },
+    {
+      "task_id": "REASON-001",
+      "response": ""
+    },
+    {
+      "task_id": "REASON-002",
+      "response": ""
+    },
+    {
+      "task_id": "REASON-003",
+      "response": ""
+    },
+    {
+      "task_id": "REASON-004",
+      "response": ""
+    },
+    {
+      "task_id": "REASON-005",
+      "response": ""
+    },
+    {
+      "task_id": "REASON-006",
+      "response": ""
+    },
+    {
+      "task_id": "REASON-007",
+      "response": ""
+    },
+    {
+      "task_id": "REASON-008",
+      "response": ""
+    },
+    {
+      "task_id": "REASON-009",
+      "response": ""
+    },
+    {
+      "task_id": "REASON-010",
+      "response": ""
+    },
+    {
+      "task_id": "JSON-001",
+      "response": ""
+    },
+    {
+      "task_id": "JSON-002",
+      "response": ""
+    },
+    {
+      "task_id": "JSON-003",
+      "response": ""
+    },
+    {
+      "task_id": "JSON-004",
+      "response": ""
+    },
+    {
+      "task_id": "JSON-005",
+      "response": ""
+    },
+    {
+      "task_id": "JSON-006",
+      "response": ""
+    },
+    {
+      "task_id": "JSON-007",
+      "response": ""
+    },
+    {
+      "task_id": "JSON-008",
+      "response": ""
+    },
+    {
+      "task_id": "JSON-009",
+      "response": ""
+    },
+    {
+      "task_id": "JSON-010",
+      "response": ""
+    },
+    {
+      "task_id": "TS-001",
+      "response": ""
+    },
+    {
+      "task_id": "TS-002",
+      "response": ""
+    },
+    {
+      "task_id": "TS-003",
+      "response": ""
+    },
+    {
+      "task_id": "TS-004",
+      "response": ""
+    },
+    {
+      "task_id": "TS-005",
+      "response": ""
+    },
+    {
+      "task_id": "TS-006",
+      "response": ""
+    },
+    {
+      "task_id": "TS-007",
+      "response": ""
+    },
+    {
+      "task_id": "TS-008",
+      "response": ""
+    },
+    {
+      "task_id": "TS-009",
+      "response": ""
+    },
+    {
+      "task_id": "TS-010",
+      "response": ""
+    }
+  ]
+}
